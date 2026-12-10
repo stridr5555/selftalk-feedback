@@ -1,0 +1,44 @@
+name: Report a SelfTalk bug
+description: Share what didn't work using a made-up example.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "This report will be public. Do not include personal details, chat text, health information, recordings, account or billing details, secrets, or unredacted screenshots. Use SelfTalk's contact page for private support."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Talk or voice
+        - Create a song or affirmation
+        - Library or playback
+        - Sign-in or settings
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: List the steps, using made-up text if needed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser (optional)
+      placeholder: Android and Chrome, for example
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Public posting check
+      options:
+        - label: I removed information that should stay private.
+          required: true
